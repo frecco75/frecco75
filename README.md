@@ -4,7 +4,7 @@ Freelance, Paris / remote. 🌐 **[Portfolio](https://frecco75.github.io/?lang=e
 
 - 15 years of backend development on high-traffic e-commerce platforms
 - Currently at BlaBlaCar; previously Galeries Lafayette, Intermarché, Rakuten and others
-- AI beyond coding assistants: harness engineering (agents, context, guardrails)
+- AI beyond coding assistants: harness engineering (agents, context, guardrails), [small example](https://github.com/frecco75/agent-harness-example)
 - Software craftsmanship: clean code, testing, architecture, mentoring
 
 ---
