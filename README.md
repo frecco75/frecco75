@@ -1,4 +1,4 @@
-### Senior Software Engineer · JVM · AI harness engineering
+### AI Native Engineer · Kotlin & Java · Harness engineering · Software craftsmanship
 
 Freelance, Paris / remote. 🌐 **[Portfolio](https://frecco75.github.io/?lang=en)** (English · Français · 中文)
 
